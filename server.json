@@ -3,12 +3,35 @@
   "name": "com.localaipicks/localaipicks",
   "title": "Local AI Picks",
   "description": "Find open-weight AI models that fit your hardware, with weight sizes, memory and sources.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://localaipicks.com/docs/mcp",
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://localaipicks.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://localaipicks.com/brand/app-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://localaipicks.com/brand/app-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    },
+    {
+      "src": "https://localaipicks.com/brand/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
     }
   ],
   "repository": {

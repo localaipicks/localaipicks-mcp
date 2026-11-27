@@ -1,6 +1,6 @@
 {
   "name": "localaipicks-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find open-weight AI models that fit your hardware, with weight sizes, memory and sources.",
   "mcpServers": {
     "localaipicks": {
